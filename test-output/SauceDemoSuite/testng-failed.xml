@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SauceDemoSuite]">
+  <test thread-count="5" name="BusinessFlowTests(failed)">
+    <classes>
+      <class name="com.saucedemo.tests.BusinessFlowTests">
+        <methods>
+          <include name="tearDownTest"/>
+          <include name="checkoutEmptyCartTest"/>
+          <include name="setupTest"/>
+          <include name="addTwoProductsAndCheckCartCount"/>
+        </methods>
+      </class> <!-- com.saucedemo.tests.BusinessFlowTests -->
+    </classes>
+  </test> <!-- BusinessFlowTests(failed) -->
+</suite> <!-- Failed suite [SauceDemoSuite] -->

@@ -1,0 +1,12 @@
+<suite name="SauceDemoSuite">
+    <test name="LoginTests">
+        <classes>
+            <class name="com.saucedemo.tests.LoginTests"/>
+        </classes>
+    </test>
+    <test name="BusinessFlowTests">
+        <classes>
+            <class name="com.saucedemo.tests.BusinessFlowTests"/>
+        </classes>
+    </test>
+</suite>

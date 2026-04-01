@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٠٦ EEST" name="SauceDemoSuite" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٨ EEST" duration-ms="22595">
+    <groups>
+    </groups>
+    <test started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٠٦ EEST" name="LoginTests" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٣ EEST" duration-ms="7588">
+      <class name="com.saucedemo.tests.LoginTests">
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:com.saucedemo.tests.LoginTests@3646a422]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٠٦ EEST" name="setupTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٠ EEST" duration-ms="4238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="invalidLoginTest()[pri:0, instance:com.saucedemo.tests.LoginTests@3646a422]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٠ EEST" name="invalidLoginTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٠ EEST" duration-ms="275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="tearDownTest()[pri:0, instance:com.saucedemo.tests.LoginTests@3646a422]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٠ EEST" name="tearDownTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١١ EEST" duration-ms="205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:com.saucedemo.tests.LoginTests@3646a422]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١١ EEST" name="setupTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٣ EEST" duration-ms="2370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="validLoginTest()[pri:0, instance:com.saucedemo.tests.LoginTests@3646a422]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٣ EEST" name="validLoginTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٣ EEST" duration-ms="250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="tearDownTest()[pri:0, instance:com.saucedemo.tests.LoginTests@3646a422]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٣ EEST" name="tearDownTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٣ EEST" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+      </class> <!-- com.saucedemo.tests.LoginTests -->
+    </test> <!-- LoginTests -->
+    <test started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٣ EEST" name="BusinessFlowTests" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٨ EEST" duration-ms="14989">
+      <class name="com.saucedemo.tests.BusinessFlowTests">
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٣ EEST" name="setupTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٦ EEST" duration-ms="2563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="addProductAndCheckout()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٦ EEST" name="addProductAndCheckout" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٧ EEST" duration-ms="554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductAndCheckout -->
+        <test-method is-config="true" signature="tearDownTest()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٧ EEST" name="tearDownTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٧ EEST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٧ EEST" name="setupTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٩ EEST" duration-ms="2504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="addTwoProductsAndCheckCartCount()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:١٩ EEST" name="addTwoProductsAndCheckCartCount" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٠ EEST" duration-ms="225" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addTwoProductsAndCheckCartCount -->
+        <test-method is-config="true" signature="tearDownTest()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٠ EEST" name="tearDownTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٠ EEST" duration-ms="181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٠ EEST" name="setupTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٢ EEST" duration-ms="2640" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="checkoutEmptyCartTest()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٢ EEST" name="checkoutEmptyCartTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٣ EEST" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutEmptyCartTest -->
+        <test-method is-config="true" signature="tearDownTest()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٣ EEST" name="tearDownTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٣ EEST" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٣ EEST" name="setupTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٥ EEST" duration-ms="2574" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="removeProductFromCartTest()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٥ EEST" name="removeProductFromCartTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٦ EEST" duration-ms="237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeProductFromCartTest -->
+        <test-method is-config="true" signature="tearDownTest()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٦ EEST" name="tearDownTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٦ EEST" duration-ms="177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٦ EEST" name="setupTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٨ EEST" duration-ms="2555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyFirstProductName()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٨ EEST" name="verifyFirstProductName" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٨ EEST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFirstProductName -->
+        <test-method is-config="true" signature="tearDownTest()[pri:0, instance:com.saucedemo.tests.BusinessFlowTests@76494737]" started-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٨ EEST" name="tearDownTest" finished-at="٢٠٢٦-٠٣-٣١T١٦:٢٣:٢٨ EEST" duration-ms="191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+      </class> <!-- com.saucedemo.tests.BusinessFlowTests -->
+    </test> <!-- BusinessFlowTests -->
+  </suite> <!-- SauceDemoSuite -->
+</testng-results>
